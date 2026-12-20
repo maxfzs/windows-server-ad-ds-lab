@@ -1,7 +1,5 @@
 # Active Directory Lab with Windows Server 2022
 
-*Spanish version: [README-es.md](README-es.md)*
-
 Setting up an Active Directory domain with two domain controllers in VirtualBox, following Microsoft Learn's guided project [*Administer Active Directory Domain Services*](https://learn.microsoft.com/en-us/training/modules/guided-project-administer-active-directory-domain-services/), which prepares you for the Microsoft Applied Skills credential of the same name. I passed that credential in December 2026.
 
 I documented it to keep my own notes of what I did and why, and so I would not just follow steps without understanding them. The names of the domain, the OUs and the users (Tailwind Traders, Sydney, Melbourne...) come from the guide. I do not publish any lab passwords, and the screenshots are cropped.
